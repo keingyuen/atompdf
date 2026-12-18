@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Dual-axis coral-to-magenta squircle mesh -->
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF3464"/>
+      <stop offset="50%" stop-color="#FF5552"/>
+      <stop offset="100%" stop-color="#FF2465"/>
+    </linearGradient>
+    <radialGradient id="bgWarmTR" cx="85%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#FF7847" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FF5552" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgWarmBL" cx="15%" cy="85%" r="65%">
+      <stop offset="0%" stop-color="#FF7246" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#FF3860" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Folded white paper shading gradients -->
+    <linearGradient id="leftLeg" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F6F8FA"/>
+      <stop offset="100%" stop-color="#E7ECF2"/>
+    </linearGradient>
+    <linearGradient id="rightLeg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4DAE2"/>
+      <stop offset="32%" stop-color="#F2F5F8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="crossRibbon" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#EAEEF3"/>
+      <stop offset="28%" stop-color="#FBFBFD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="paperShadow" x="-18%" y="-14%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#9A1038" flood-opacity="0.34"/>
+    </filter>
+    <filter id="foldShadow" x="-20%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#6A1B32" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Squircle container (AtomPDF coral-magenta app icon) -->
+  <rect x="46" y="46" width="932" height="932" rx="220" ry="220" fill="url(#bgMain)"/>
+  <rect x="46" y="46" width="932" height="932" rx="220" ry="220" fill="url(#bgWarmTR)"/>
+  <rect x="46" y="46" width="932" height="932" rx="220" ry="220" fill="url(#bgWarmBL)"/>
+
+  <!-- Origami folded-paper "A" mark -->
+  <g filter="url(#paperShadow)">
+    <!-- Right descending leg (tucked behind apex fold) -->
+    <path d="M518 232 C548 232 568 250 582 288 L762 764 L668 764 C644 764 628 750 618 724 L478 342 Z" fill="url(#rightLeg)"/>
+    <!-- Left descending leg with curved apex over-fold -->
+    <path d="M460 232 L546 232 C522 232 504 252 492 288 L352 724 C342 750 326 764 302 764 L262 764 L416 286 C428 248 442 232 460 232 Z" fill="url(#leftLeg)"/>
+    <!-- Sweeping folded-paper foreground crossbar ribbon -->
+    <path d="M286 704 C308 614 352 574 422 574 L584 574 C638 574 666 544 662 498 L694 584 C702 638 660 676 592 676 L404 676 C348 676 312 694 286 734 Z" fill="url(#crossRibbon)" filter="url(#foldShadow)"/>
+  </g>
+</svg>

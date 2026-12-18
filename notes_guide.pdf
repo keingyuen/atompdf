@@ -1,0 +1,476 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 17 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R ] /Count 6 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3093 >>
+stream
+0.145 0.388 0.922 rg 56 786 483 4 re f
+0.35 0.38 0.45 rg
+BT /F2 9 Tf 56 798 Td (KEIPDF QUICK GUIDE   |   SECTION 1) Tj ET
+BT /F1 9 Tf 495 798 Td (Page 01 / 06) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 22 Tf 56 746 Td (Chapter 1: Ultra-Light 120Hz Native Rendering) Tj ET
+0.18 0.22 0.29 rg
+BT /F1 11.5 Tf 56 708 Td (Page 1 verifies continuous 120Hz VSync smooth scrolling on a 2560x1600 display.) Tj ET
+BT /F1 11.5 Tf 56 690 Td (KeiPDF pairs SumatraPDF's instant cold-start philosophy with single-pass HiDPI GPU) Tj ET
+BT /F1 11.5 Tf 56 672 Td (compositing and DXGI Waitable Flip-Model SwapChain plus N+1 crisp prefetching.) Tj ET
+BT /F1 11.5 Tf 56 654 Td (Try spinning your mouse wheel slowly for line-by-line precision, then flick rapidly) Tj ET
+BT /F1 11.5 Tf 56 636 Td (for adaptive momentum. Press Ctrl+F to search smooth highlights or F12 for Contents.) Tj ET
+0.96 0.97 0.99 rg 56 540 483 68 re f
+0.145 0.388 0.922 rg 56 540 4 68 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 72 586 Td (Phase 2 Controls - Page 1) Tj ET
+0.28 0.33 0.41 rg
+BT /F1 10 Tf 72 566 Td (Ctrl+F: Inline Search   |   F12: Contents Outline   |   Ctrl+Tab / Ctrl+W: Tabs) Tj ET
+BT /F1 10 Tf 72 550 Td (T: Light / Warm / Dark   |   I: Night Invert   |   F11: Zen   |   Ctrl+,: Physics) Tj ET
+0.85 0.88 0.92 RG 0.6 w
+56 500 m 539 500 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 511 Td (Row 01 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 466 m 539 466 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 477 Td (Row 02 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 432 m 539 432 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 443 Td (Row 03 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 398 m 539 398 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 409 Td (Row 04 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 364 m 539 364 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 375 Td (Row 05 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 330 m 539 330 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 341 Td (Row 06 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 296 m 539 296 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 307 Td (Row 07 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 262 m 539 262 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 273 Td (Row 08 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 228 m 539 228 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 239 Td (Row 09 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 194 m 539 194 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 205 Td (Row 10 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 160 m 539 160 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 171 Td (Row 11 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+56 126 m 539 126 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 137 Td (Row 12 - KeiPDF Smooth Scroll Sharpness Check [Page 01] - 0123456789) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 9 Tf 56 44 Td (KeiPDF Phase 2  |  Rust + Win32 + D3D11/D2D1 + PDFium Single-Pass HiDPI) Tj ET
+BT /F2 9 Tf 508 44 Td (1 / 6) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3093 >>
+stream
+0.851 0.467 0.024 rg 56 786 483 4 re f
+0.35 0.38 0.45 rg
+BT /F2 9 Tf 56 798 Td (KEIPDF QUICK GUIDE   |   SECTION 1) Tj ET
+BT /F1 9 Tf 495 798 Td (Page 02 / 06) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 22 Tf 56 746 Td (Chapter 2: Ultra-Light 120Hz Native Rendering) Tj ET
+0.18 0.22 0.29 rg
+BT /F1 11.5 Tf 56 708 Td (Page 2 verifies continuous 120Hz VSync smooth scrolling on a 2560x1600 display.) Tj ET
+BT /F1 11.5 Tf 56 690 Td (KeiPDF pairs SumatraPDF's instant cold-start philosophy with single-pass HiDPI GPU) Tj ET
+BT /F1 11.5 Tf 56 672 Td (compositing and DXGI Waitable Flip-Model SwapChain plus N+1 crisp prefetching.) Tj ET
+BT /F1 11.5 Tf 56 654 Td (Try spinning your mouse wheel slowly for line-by-line precision, then flick rapidly) Tj ET
+BT /F1 11.5 Tf 56 636 Td (for adaptive momentum. Press Ctrl+F to search smooth highlights or F12 for Contents.) Tj ET
+0.96 0.97 0.99 rg 56 540 483 68 re f
+0.851 0.467 0.024 rg 56 540 4 68 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 72 586 Td (Phase 2 Controls - Page 2) Tj ET
+0.28 0.33 0.41 rg
+BT /F1 10 Tf 72 566 Td (Ctrl+F: Inline Search   |   F12: Contents Outline   |   Ctrl+Tab / Ctrl+W: Tabs) Tj ET
+BT /F1 10 Tf 72 550 Td (T: Light / Warm / Dark   |   I: Night Invert   |   F11: Zen   |   Ctrl+,: Physics) Tj ET
+0.85 0.88 0.92 RG 0.6 w
+56 500 m 539 500 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 511 Td (Row 01 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 466 m 539 466 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 477 Td (Row 02 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 432 m 539 432 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 443 Td (Row 03 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 398 m 539 398 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 409 Td (Row 04 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 364 m 539 364 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 375 Td (Row 05 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 330 m 539 330 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 341 Td (Row 06 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 296 m 539 296 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 307 Td (Row 07 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 262 m 539 262 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 273 Td (Row 08 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 228 m 539 228 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 239 Td (Row 09 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 194 m 539 194 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 205 Td (Row 10 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 160 m 539 160 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 171 Td (Row 11 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+56 126 m 539 126 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 137 Td (Row 12 - KeiPDF Smooth Scroll Sharpness Check [Page 02] - 0123456789) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 9 Tf 56 44 Td (KeiPDF Phase 2  |  Rust + Win32 + D3D11/D2D1 + PDFium Single-Pass HiDPI) Tj ET
+BT /F2 9 Tf 508 44 Td (2 / 6) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3093 >>
+stream
+0.145 0.388 0.922 rg 56 786 483 4 re f
+0.35 0.38 0.45 rg
+BT /F2 9 Tf 56 798 Td (KEIPDF QUICK GUIDE   |   SECTION 1) Tj ET
+BT /F1 9 Tf 495 798 Td (Page 03 / 06) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 22 Tf 56 746 Td (Chapter 3: Ultra-Light 120Hz Native Rendering) Tj ET
+0.18 0.22 0.29 rg
+BT /F1 11.5 Tf 56 708 Td (Page 3 verifies continuous 120Hz VSync smooth scrolling on a 2560x1600 display.) Tj ET
+BT /F1 11.5 Tf 56 690 Td (KeiPDF pairs SumatraPDF's instant cold-start philosophy with single-pass HiDPI GPU) Tj ET
+BT /F1 11.5 Tf 56 672 Td (compositing and DXGI Waitable Flip-Model SwapChain plus N+1 crisp prefetching.) Tj ET
+BT /F1 11.5 Tf 56 654 Td (Try spinning your mouse wheel slowly for line-by-line precision, then flick rapidly) Tj ET
+BT /F1 11.5 Tf 56 636 Td (for adaptive momentum. Press Ctrl+F to search smooth highlights or F12 for Contents.) Tj ET
+0.96 0.97 0.99 rg 56 540 483 68 re f
+0.145 0.388 0.922 rg 56 540 4 68 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 72 586 Td (Phase 2 Controls - Page 3) Tj ET
+0.28 0.33 0.41 rg
+BT /F1 10 Tf 72 566 Td (Ctrl+F: Inline Search   |   F12: Contents Outline   |   Ctrl+Tab / Ctrl+W: Tabs) Tj ET
+BT /F1 10 Tf 72 550 Td (T: Light / Warm / Dark   |   I: Night Invert   |   F11: Zen   |   Ctrl+,: Physics) Tj ET
+0.85 0.88 0.92 RG 0.6 w
+56 500 m 539 500 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 511 Td (Row 01 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 466 m 539 466 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 477 Td (Row 02 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 432 m 539 432 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 443 Td (Row 03 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 398 m 539 398 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 409 Td (Row 04 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 364 m 539 364 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 375 Td (Row 05 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 330 m 539 330 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 341 Td (Row 06 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 296 m 539 296 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 307 Td (Row 07 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 262 m 539 262 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 273 Td (Row 08 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 228 m 539 228 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 239 Td (Row 09 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 194 m 539 194 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 205 Td (Row 10 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 160 m 539 160 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 171 Td (Row 11 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+56 126 m 539 126 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 137 Td (Row 12 - KeiPDF Smooth Scroll Sharpness Check [Page 03] - 0123456789) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 9 Tf 56 44 Td (KeiPDF Phase 2  |  Rust + Win32 + D3D11/D2D1 + PDFium Single-Pass HiDPI) Tj ET
+BT /F2 9 Tf 508 44 Td (3 / 6) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3093 >>
+stream
+0.851 0.467 0.024 rg 56 786 483 4 re f
+0.35 0.38 0.45 rg
+BT /F2 9 Tf 56 798 Td (KEIPDF QUICK GUIDE   |   SECTION 1) Tj ET
+BT /F1 9 Tf 495 798 Td (Page 04 / 06) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 22 Tf 56 746 Td (Chapter 4: Ultra-Light 120Hz Native Rendering) Tj ET
+0.18 0.22 0.29 rg
+BT /F1 11.5 Tf 56 708 Td (Page 4 verifies continuous 120Hz VSync smooth scrolling on a 2560x1600 display.) Tj ET
+BT /F1 11.5 Tf 56 690 Td (KeiPDF pairs SumatraPDF's instant cold-start philosophy with single-pass HiDPI GPU) Tj ET
+BT /F1 11.5 Tf 56 672 Td (compositing and DXGI Waitable Flip-Model SwapChain plus N+1 crisp prefetching.) Tj ET
+BT /F1 11.5 Tf 56 654 Td (Try spinning your mouse wheel slowly for line-by-line precision, then flick rapidly) Tj ET
+BT /F1 11.5 Tf 56 636 Td (for adaptive momentum. Press Ctrl+F to search smooth highlights or F12 for Contents.) Tj ET
+0.96 0.97 0.99 rg 56 540 483 68 re f
+0.851 0.467 0.024 rg 56 540 4 68 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 72 586 Td (Phase 2 Controls - Page 4) Tj ET
+0.28 0.33 0.41 rg
+BT /F1 10 Tf 72 566 Td (Ctrl+F: Inline Search   |   F12: Contents Outline   |   Ctrl+Tab / Ctrl+W: Tabs) Tj ET
+BT /F1 10 Tf 72 550 Td (T: Light / Warm / Dark   |   I: Night Invert   |   F11: Zen   |   Ctrl+,: Physics) Tj ET
+0.85 0.88 0.92 RG 0.6 w
+56 500 m 539 500 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 511 Td (Row 01 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 466 m 539 466 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 477 Td (Row 02 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 432 m 539 432 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 443 Td (Row 03 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 398 m 539 398 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 409 Td (Row 04 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 364 m 539 364 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 375 Td (Row 05 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 330 m 539 330 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 341 Td (Row 06 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 296 m 539 296 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 307 Td (Row 07 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 262 m 539 262 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 273 Td (Row 08 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 228 m 539 228 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 239 Td (Row 09 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 194 m 539 194 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 205 Td (Row 10 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 160 m 539 160 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 171 Td (Row 11 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+56 126 m 539 126 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 137 Td (Row 12 - KeiPDF Smooth Scroll Sharpness Check [Page 04] - 0123456789) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 9 Tf 56 44 Td (KeiPDF Phase 2  |  Rust + Win32 + D3D11/D2D1 + PDFium Single-Pass HiDPI) Tj ET
+BT /F2 9 Tf 508 44 Td (4 / 6) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3093 >>
+stream
+0.145 0.388 0.922 rg 56 786 483 4 re f
+0.35 0.38 0.45 rg
+BT /F2 9 Tf 56 798 Td (KEIPDF QUICK GUIDE   |   SECTION 2) Tj ET
+BT /F1 9 Tf 495 798 Td (Page 05 / 06) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 22 Tf 56 746 Td (Chapter 5: Ultra-Light 120Hz Native Rendering) Tj ET
+0.18 0.22 0.29 rg
+BT /F1 11.5 Tf 56 708 Td (Page 5 verifies continuous 120Hz VSync smooth scrolling on a 2560x1600 display.) Tj ET
+BT /F1 11.5 Tf 56 690 Td (KeiPDF pairs SumatraPDF's instant cold-start philosophy with single-pass HiDPI GPU) Tj ET
+BT /F1 11.5 Tf 56 672 Td (compositing and DXGI Waitable Flip-Model SwapChain plus N+1 crisp prefetching.) Tj ET
+BT /F1 11.5 Tf 56 654 Td (Try spinning your mouse wheel slowly for line-by-line precision, then flick rapidly) Tj ET
+BT /F1 11.5 Tf 56 636 Td (for adaptive momentum. Press Ctrl+F to search smooth highlights or F12 for Contents.) Tj ET
+0.96 0.97 0.99 rg 56 540 483 68 re f
+0.145 0.388 0.922 rg 56 540 4 68 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 72 586 Td (Phase 2 Controls - Page 5) Tj ET
+0.28 0.33 0.41 rg
+BT /F1 10 Tf 72 566 Td (Ctrl+F: Inline Search   |   F12: Contents Outline   |   Ctrl+Tab / Ctrl+W: Tabs) Tj ET
+BT /F1 10 Tf 72 550 Td (T: Light / Warm / Dark   |   I: Night Invert   |   F11: Zen   |   Ctrl+,: Physics) Tj ET
+0.85 0.88 0.92 RG 0.6 w
+56 500 m 539 500 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 511 Td (Row 01 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 466 m 539 466 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 477 Td (Row 02 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 432 m 539 432 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 443 Td (Row 03 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 398 m 539 398 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 409 Td (Row 04 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 364 m 539 364 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 375 Td (Row 05 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 330 m 539 330 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 341 Td (Row 06 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 296 m 539 296 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 307 Td (Row 07 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 262 m 539 262 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 273 Td (Row 08 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 228 m 539 228 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 239 Td (Row 09 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 194 m 539 194 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 205 Td (Row 10 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 160 m 539 160 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 171 Td (Row 11 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+56 126 m 539 126 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 137 Td (Row 12 - KeiPDF Smooth Scroll Sharpness Check [Page 05] - 0123456789) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 9 Tf 56 44 Td (KeiPDF Phase 2  |  Rust + Win32 + D3D11/D2D1 + PDFium Single-Pass HiDPI) Tj ET
+BT /F2 9 Tf 508 44 Td (5 / 6) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3093 >>
+stream
+0.851 0.467 0.024 rg 56 786 483 4 re f
+0.35 0.38 0.45 rg
+BT /F2 9 Tf 56 798 Td (KEIPDF QUICK GUIDE   |   SECTION 2) Tj ET
+BT /F1 9 Tf 495 798 Td (Page 06 / 06) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 22 Tf 56 746 Td (Chapter 6: Ultra-Light 120Hz Native Rendering) Tj ET
+0.18 0.22 0.29 rg
+BT /F1 11.5 Tf 56 708 Td (Page 6 verifies continuous 120Hz VSync smooth scrolling on a 2560x1600 display.) Tj ET
+BT /F1 11.5 Tf 56 690 Td (KeiPDF pairs SumatraPDF's instant cold-start philosophy with single-pass HiDPI GPU) Tj ET
+BT /F1 11.5 Tf 56 672 Td (compositing and DXGI Waitable Flip-Model SwapChain plus N+1 crisp prefetching.) Tj ET
+BT /F1 11.5 Tf 56 654 Td (Try spinning your mouse wheel slowly for line-by-line precision, then flick rapidly) Tj ET
+BT /F1 11.5 Tf 56 636 Td (for adaptive momentum. Press Ctrl+F to search smooth highlights or F12 for Contents.) Tj ET
+0.96 0.97 0.99 rg 56 540 483 68 re f
+0.851 0.467 0.024 rg 56 540 4 68 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 72 586 Td (Phase 2 Controls - Page 6) Tj ET
+0.28 0.33 0.41 rg
+BT /F1 10 Tf 72 566 Td (Ctrl+F: Inline Search   |   F12: Contents Outline   |   Ctrl+Tab / Ctrl+W: Tabs) Tj ET
+BT /F1 10 Tf 72 550 Td (T: Light / Warm / Dark   |   I: Night Invert   |   F11: Zen   |   Ctrl+,: Physics) Tj ET
+0.85 0.88 0.92 RG 0.6 w
+56 500 m 539 500 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 511 Td (Row 01 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 466 m 539 466 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 477 Td (Row 02 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 432 m 539 432 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 443 Td (Row 03 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 398 m 539 398 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 409 Td (Row 04 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 364 m 539 364 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 375 Td (Row 05 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 330 m 539 330 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 341 Td (Row 06 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 296 m 539 296 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 307 Td (Row 07 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 262 m 539 262 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 273 Td (Row 08 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 228 m 539 228 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 239 Td (Row 09 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 194 m 539 194 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 205 Td (Row 10 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 160 m 539 160 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 171 Td (Row 11 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+56 126 m 539 126 l S
+0.12 0.15 0.22 rg
+BT /F1 10 Tf 64 137 Td (Row 12 - KeiPDF Smooth Scroll Sharpness Check [Page 06] - 0123456789) Tj ET
+0.45 0.50 0.58 rg
+BT /F1 9 Tf 56 44 Td (KeiPDF Phase 2  |  Rust + Win32 + D3D11/D2D1 + PDFium Single-Pass HiDPI) Tj ET
+BT /F2 9 Tf 508 44 Td (6 / 6) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 15 0 R >>
+endobj
+17 0 obj
+<< /Type /Outlines /First 18 0 R /Last 23 0 R /Count 8 >>
+endobj
+18 0 obj
+<< /Title (Section 1: Architecture Part 1) /Parent 17 0 R /Next 23 0 R /First 19 0 R /Last 22 0 R /Count 4 /Dest [6 0 R /XYZ 0 820 0] >>
+endobj
+19 0 obj
+<< /Title (Chapter 1: 120Hz Rendering) /Parent 18 0 R /Next 20 0 R /Dest [6 0 R /XYZ 0 770 0] >>
+endobj
+20 0 obj
+<< /Title (Chapter 2: 120Hz Rendering) /Parent 18 0 R /Prev 19 0 R /Next 21 0 R /Dest [8 0 R /XYZ 0 770 0] >>
+endobj
+21 0 obj
+<< /Title (Chapter 3: 120Hz Rendering) /Parent 18 0 R /Prev 20 0 R /Next 22 0 R /Dest [10 0 R /XYZ 0 770 0] >>
+endobj
+22 0 obj
+<< /Title (Chapter 4: 120Hz Rendering) /Parent 18 0 R /Prev 21 0 R /Dest [12 0 R /XYZ 0 770 0] >>
+endobj
+23 0 obj
+<< /Title (Section 2: Architecture Part 2) /Parent 17 0 R /Prev 18 0 R /First 24 0 R /Last 25 0 R /Count 2 /Dest [14 0 R /XYZ 0 820 0] >>
+endobj
+24 0 obj
+<< /Title (Chapter 5: 120Hz Rendering) /Parent 23 0 R /Next 25 0 R /Dest [14 0 R /XYZ 0 770 0] >>
+endobj
+25 0 obj
+<< /Title (Chapter 6: 120Hz Rendering) /Parent 23 0 R /Prev 24 0 R /Dest [16 0 R /XYZ 0 770 0] >>
+endobj
+xref
+0 26
+0000000000 65535 f 
+0000000015 00000 n 
+0000000081 00000 n 
+0000000174 00000 n 
+0000000244 00000 n 
+0000000319 00000 n 
+0000003464 00000 n 
+0000003600 00000 n 
+0000006745 00000 n 
+0000006881 00000 n 
+0000010026 00000 n 
+0000010163 00000 n 
+0000013309 00000 n 
+0000013447 00000 n 
+0000016593 00000 n 
+0000016731 00000 n 
+0000019877 00000 n 
+0000020015 00000 n 
+0000020089 00000 n 
+0000020242 00000 n 
+0000020355 00000 n 
+0000020481 00000 n 
+0000020608 00000 n 
+0000020722 00000 n 
+0000020876 00000 n 
+0000020990 00000 n 
+trailer
+<< /Size 26 /Root 1 0 R >>
+startxref
+21104
+%%EOF
